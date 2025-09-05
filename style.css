@@ -1,0 +1,76 @@
+/* ---- Estilos Generales y del Cuerpo ---- */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0d1117; /* Color de fondo oscuro (casi negro) */
+    color: #e6e6e6; /* Color de texto blanco-gris para contraste */
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* ---- Encabezados ---- */
+h1 {
+    font-size: 2.5rem;
+    color: #ffd700; /* Dorado para el título principal, como el Sol */
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 2rem;
+    color: #a0c4ff; /* Azul suave para los subtítulos */
+    border-bottom: 2px solid #a0c4ff;
+    padding-bottom: 5px;
+    margin-top: 40px;
+}
+
+h3 {
+    font-size: 1.5rem;
+    color: #ff9f5a; /* Naranja-amarillo para los títulos de las secciones */
+    margin-top: 25px;
+}
+
+/* ---- Párrafos y Listas ---- */
+p {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 10px auto;
+}
+
+ul {
+    max-width: 800px;
+    margin: 20px auto;
+    padding-left: 0;
+    list-style-type: none; /* Quita los puntos de la lista */
+    text-align: left;
+}
+
+li {
+    background-color: #161b22;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 3px solid #6c757d;
+}
+
+/* ---- Estilos de la Imagen del Sol ---- */
+.imagen-sol {
+    width: 100%; /* El ancho que ocupará la imagen, ajusta si es necesario */
+    max-width: 400px; /* Tamaño máximo para que no se vea gigante en pantallas grandes */
+    height: auto;
+    border-radius: 50%; /* Hace la imagen redonda */
+    box-shadow: 0 0 50px 10px rgba(255, 165, 0, 0.7); /* Agrega un resplandor al sol */
+    margin: 20px 0;
+}
+
+/* ---- Estilo para las palabras resaltadas en las listas ---- */
+.resaltado {
+    font-weight: bold;
+    color: #ffd700;
+    text-transform: uppercase;
+}
